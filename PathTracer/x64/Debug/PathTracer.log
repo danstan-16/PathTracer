@@ -1,2 +1,6 @@
-﻿  Main.cpp
+﻿  FrameBuffer.cpp
+  Main.cpp
+  Renderer.cpp
+  Generating Code...
+  LINK : C:\Users\dshelby\Desktop\Assignments\Quarter 5\Computer Graphics\PathTracer\Build\PathTracer.exe not found or not built by the last incremental link; performing full link
   PathTracer.vcxproj -> C:\Users\dshelby\Desktop\Assignments\Quarter 5\Computer Graphics\PathTracer\Build\PathTracer.exe
