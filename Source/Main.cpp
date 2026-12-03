@@ -1,7 +1,24 @@
 #include "Renderer.h"
 #include "Framebuffer.h"
+#include "Camera.h"
 
 #include <cstdlib>
+
+glm::vec3 RayColor(const Ray& ray)
+{
+    // TODO: Normalize the ray direction.
+    glm::vec3 direction = glm::normalize(ray.m_direction);
+
+    // TODO: Remap the vertical direction to a range of 0 to 1.
+    float t = (direction.y + 1) * 0.5f;
+
+    // TODO: Define the white and sky blue colors.
+    glm::vec3 white = { 1.0f, 1.0f, 1.0f };
+    glm::vec3 blue = { 0.5f, 0.7f, 1.0f };
+
+    // TODO: Return the interpolated color.
+    return glm::mix(white, blue, t);
+}
 
 int main(int argc, char* argv[])
 {
@@ -36,18 +53,30 @@ int main(int argc, char* argv[])
 
         if (quit)
             break;
+        float aspectRaio = WIDTH / HEIGHT;
+        Camera camera(aspectRaio);
 
         // Clear the framebuffer to black.
         framebuffer.Clear();
 
         // Generate randomly positioned white pixels.
-        for (int i = 0; i < 300; i++)
+        for (int y = 0; y < HEIGHT; y++)
         {
-            framebuffer.SetPixel(
-                std::rand() % WIDTH,
-                std::rand() % HEIGHT,
-                glm::vec3(1.0f)
-            );
+            for (int x = 0; x < WIDTH; x++)
+            {
+                // TODO: Convert pixel coordinates to UV coordinates.
+                float u = (x + 0.5f) / WIDTH;
+                float v = ((y + 0.5f) / HEIGHT);
+                glm::vec2 uv = { u, v };
+                // TODO: Generate a ray using the camera.
+                Ray ray = camera.GetRay(uv);
+
+                // TODO: Calculate the color returned by the ray.
+                glm::vec3 color = RayColor(ray);
+
+                // TODO: Set the framebuffer pixel to the color.
+                framebuffer.SetPixel(x, y, color);
+            }
         }
 
         // Upload the pixel data to the SDL texture.

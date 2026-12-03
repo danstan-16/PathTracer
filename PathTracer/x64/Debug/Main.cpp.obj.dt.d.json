@@ -422,7 +422,9 @@
             "c:\\users\\dshelby\\desktop\\assignments\\quarter 5\\computer graphics\\pathtracer\\thirdparty\\glm\\glm\\detail\\setup.hpp",
             "c:\\users\\dshelby\\desktop\\assignments\\quarter 5\\computer graphics\\pathtracer\\thirdparty\\glm\\glm\\detail\\type_half.inl",
             "c:\\users\\dshelby\\desktop\\assignments\\quarter 5\\computer graphics\\pathtracer\\thirdparty\\glm\\glm\\integer.hpp",
-            "c:\\users\\dshelby\\desktop\\assignments\\quarter 5\\computer graphics\\pathtracer\\thirdparty\\glm\\glm\\detail\\func_integer.inl"
+            "c:\\users\\dshelby\\desktop\\assignments\\quarter 5\\computer graphics\\pathtracer\\thirdparty\\glm\\glm\\detail\\func_integer.inl",
+            "c:\\users\\dshelby\\desktop\\assignments\\quarter 5\\computer graphics\\pathtracer\\source\\camera.h",
+            "c:\\users\\dshelby\\desktop\\assignments\\quarter 5\\computer graphics\\pathtracer\\source\\ray.h"
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []
